@@ -113,8 +113,6 @@ with AI-assisted programming and documentation.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=satjeetyyc&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" width="90%" alt="GitHub statistics" />
-
 <img src="https://streak-stats.demolab.com?user=satjeetyyc&theme=tokyonight&hide_border=true&background=0D1117" width="90%" alt="GitHub streak" />
 
 </div>
