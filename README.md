@@ -78,13 +78,34 @@ into practical software solutions.
 
 ## 📂 04 / Projects
 
-My portfolio is currently under development.
+### 🖼️ PixelForge — Image Processing Studio
 
-I am working towards building practical applications
-that demonstrate programming, problem-solving and
-software development skills.
+A Python desktop image editor featuring interactive editing,
+image transformations, RGB histogram visualization,
+and automated testing.
 
-Stay tuned for upcoming project releases.
+![Version](https://img.shields.io/badge/Version-3.0.1-10B981?style=flat-square)
+![Tests](https://img.shields.io/badge/Unit_Tests-61-10B981?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
+[![CI](https://github.com/satjeetyyc/PixelForge/actions/workflows/tests.yml/badge.svg)](https://github.com/satjeetyyc/PixelForge/actions/workflows/tests.yml)
+
+**Project Highlights**
+
+- Interactive desktop graphical interface
+- Advanced image processing and transformations
+- 61 automated unit tests
+- Successful CI across six testing environments
+- Python 3.13 and 3.14 test verification
+- Four published releases
+- MIT open-source license
+
+**Technologies:** Python, CustomTkinter, Pillow, Pytest, GitHub Actions
+
+An independent educational portfolio project developed
+with AI-assisted programming and documentation.
+
+[View Repository](https://github.com/satjeetyyc/PixelForge) |
+[Latest Release](https://github.com/satjeetyyc/PixelForge/releases/latest)
 
 ---
 
